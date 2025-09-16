@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IA de Emociones (sin cuenta)</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Cargamos Web Stable Diffusion -->
+  <script src="https://websd.mlc.ai/mlc-stable-diffusion.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div id="input-container">
+    <input type="text" id="text-input" placeholder="Escribe 'generame una imagen'… deja que el arte lo traduzca">
+    <button id="generate-btn">Generar</button>
+  </div>
+  <div id="image-container"></div>
+  <div id="loading">Cargando modelo... esto puede tardar ⏳</div>
+  <button id="save-btn">Guardar Imagen</button>
+</body>
+</html>
